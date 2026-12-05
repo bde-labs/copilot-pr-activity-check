@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case "$0" in
+  */*) cd "${0%/*}" ;;
+  *) cd . ;;
+esac
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
