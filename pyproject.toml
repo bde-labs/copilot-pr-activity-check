@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copilot-pr-activity-check"
+version = "0.1.0"
+description = "Check one saved per-user Copilot pull_requests object offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["copilot", "pull-requests", "usage-metrics", "json", "cli", "offline"]
+
+[project.scripts]
+copilot-pr-activity-check = "copilot_pr_activity_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/copilot-pr-activity-check"
+Repository = "https://github.com/bde-labs/copilot-pr-activity-check"
+Issues = "https://github.com/bde-labs/copilot-pr-activity-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["copilot_pr_activity_check*"]

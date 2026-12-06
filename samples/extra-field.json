@@ -1,0 +1,13 @@
+{
+  "client_telemetry_present": true,
+  "pull_requests": {
+    "total_created": 1,
+    "total_created_by_copilot": 0,
+    "total_reviewed": 0,
+    "total_reviewed_by_copilot": 1,
+    "total_merged": 2,
+    "total_merged_created_by_copilot": 0,
+    "total_merged_reviewed_by_copilot": 1,
+    "median_minutes_to_merge": 4
+  }
+}
