@@ -41,3 +41,5 @@ The command reads one saved file offline. It ignores other user fields and does 
 ## Contributing
 
 Issues, fixtures, and pull requests are welcome. Please file issues at https://github.com/bde-labs/copilot-pr-activity-check/issues. Run `bash check` before submitting changes.
+
+Report bugs or request checks at https://github.com/bde-labs/copilot-pr-activity-check/issues. Ask questions and share fixtures at https://github.com/bde-labs/copilot-pr-activity-check/discussions.

@@ -6,9 +6,23 @@ build-backend = "setuptools.build_meta"
 name = "copilot-pr-activity-check"
 version = "0.1.0"
 description = "Check one saved per-user Copilot pull_requests object offline."
+readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 keywords = ["copilot", "pull-requests", "usage-metrics", "json", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Utilities",
+]
 
 [project.scripts]
 copilot-pr-activity-check = "copilot_pr_activity_check.cli:main"
